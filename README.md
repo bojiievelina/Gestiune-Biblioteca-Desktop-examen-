@@ -1,6 +1,6 @@
 # Gestiune-Biblioteca-Desktop-examen-
 # Figma 
-https://www.figma.com/site/mJ55Tso6v4OZAwLBAtoVjR/Gestionarea-Biblioteciii?node-id=0-1&t=kOLbuAgsOahjQUav-1
+https://www.figma.com/site/mJ55Tso6v4OZAwLBAtoVjR/Gestionarea-Biblioteciii?node-id=0-1&t=trjz99Sqq0uxvEBi-1
 
 # Diagrama UML
 Diagrama este reprezentata in folderul "diagrams"
